@@ -192,3 +192,4 @@ Executes ad-hoc analytical SQL queries directly on DuckDB marts:
 
 
 <!-- Last Maintenance Audit: 2026-12-03 -->
+<!-- Audit Sync: 09:01:12.058782 #11 -->
