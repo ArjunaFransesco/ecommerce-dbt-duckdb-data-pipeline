@@ -191,5 +191,5 @@ Executes ad-hoc analytical SQL queries directly on DuckDB marts:
 - **Portfolio Website:** [https://github.com/ArjunaFransesco/arjuna-portfolio](https://github.com/ArjunaFransesco/arjuna-portfolio)
 
 
-<!-- Last Maintenance Audit: 2026-12-03 -->
+<!-- Last Maintenance Audit: 2026-12-04 -->
 <!-- Audit Sync: 09:01:12.058782 #11 -->
